@@ -7,6 +7,8 @@ from io import BytesIO
 from PIL import Image
 import uuid
 
+import utils.transport
+import utils.session
 # Configure logging
 logger = logging.getLogger()
 logger.setLevel(os.environ.get('LOG_LEVEL', 'INFO'))
